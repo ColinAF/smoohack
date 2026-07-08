@@ -9343,6 +9343,16 @@
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/forrest_path_01/border.bin",
       "blockdata_filepath": "data/layouts/forrest_path_01/map.bin"
+    },
+    {
+      "id": "LAYOUT_FORREST_PATH_02",
+      "name": "forrest_path_02_Layout",
+      "width": 40,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/forrest_path_02/border.bin",
+      "blockdata_filepath": "data/layouts/forrest_path_02/map.bin"
     }
   ]
 }

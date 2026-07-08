@@ -17,6 +17,11 @@
       "map": "MAP_DEV_START",
       "offset": 0,
       "direction": "down"
+    },
+    {
+      "map": "MAP_FORREST_PATH_02",
+      "offset": 0,
+      "direction": "up"
     }
   ],
   "object_events": [],

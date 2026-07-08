@@ -1741,3 +1741,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/devStart/scripts.inc"
 
 	.include "data/maps/forrest_path_01/scripts.inc"
+
+	.include "data/maps/forrest_path_02/scripts.inc"
